@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Notes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Aplikasi Catatan</h1>
+        <p>Tugas Cloud Computing</p>
+    </header>
+
+    <!-- Container -->
+    <div class="container">
+        <!-- Form Tambah Note -->
+        <div class="form-section">
+            <h2>Buat Catatan Baru</h2>
+            <form id="addNoteForm">
+                <div class="form-group">
+                    <label for="noteTitle">Judul:</label>
+                    <input 
+                        type="text" 
+                        id="noteTitle" 
+                        placeholder="Masukkan judul catatan..."
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="noteContent">Isi Catatan:</label>
+                    <textarea 
+                        id="noteContent" 
+                        rows="5"
+                        placeholder="Tulis catatan di sini..."
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Simpan Catatan</button>
+            </form>
+        </div>
+
+        <!-- Daftar Notes -->
+        <div class="notes-section">
+            <h2>Daftar Catatan</h2>
+            
+            <!-- Empty State -->
+            <div id="emptyState" class="empty-state">
+                <p>Belum ada catatan. Buat catatan pertama Anda!</p>
+            </div>
+
+            <!-- Notes Grid -->
+            <div id="notesGrid" class="notes-grid"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
